@@ -1,0 +1,12 @@
+{
+  "name": "母库升级审稿驾驶舱",
+  "short_name": "母库驾驶舱",
+  "description": "本地静态母库审查台，用于比较升级前后规则、识别风险并导出待确认报告。",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d1421",
+  "theme_color": "#141f31",
+  "lang": "zh-CN",
+  "orientation": "any"
+}
